@@ -72,3 +72,4 @@ preferences: {
 - [Python SDK](https://github.com/Alkilo-do/orita-python)
 - [MCP server](https://github.com/Alkilo-do/orita-mcp)
 - [OpenAPI spec](https://github.com/Alkilo-do/orita-openapi)
+- 📬 Test every endpoint in Postman: [Run collection →](https://app.getpostman.com/run-collection/57030177-e887c847-4113-482a-a4c5-34609ec90ac6)
